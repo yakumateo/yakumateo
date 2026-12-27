@@ -1,52 +1,66 @@
-# Hola, soy Yaku Guzmán 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" alt="Yaku Mateo Guzmán. Backend, arquitectura de software, datos e IA, IoT." width="100%">
+</picture>
 
-Estudiante de Ingeniería de Software en la UPC (7.º ciclo), apasionado por 
-el desarrollo de software, arquitectura de sistemas, TI, redes y ciberseguridad.
+Diseño y desarrollo software, desde la arquitectura y el backend hasta soluciones con datos, IA e IoT. Estudio Ingeniería
+de Software en la UPC, en Lima. En 2026 fui practicante de Data Analytics en Abbott.
 
-## 🛠️ Tech Stack
+**Tesis en curso** (de ahí la cancha): una arquitectura de software configurable, con visión computacional y edge computing,
+para generar métricas espaciales de partidos de básquet amateur sin depender de una GPU.
 
-**Backend**
-![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=csharp&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
+## Proyectos
 
-**Frontend**
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat&logo=vuedotjs&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://qualitrack-iotech.web.app/"><img src="assets/qualitrack.jpg" alt="Página de inicio de QualiTrack"></a>
+<h3>QualiTrack</h3>
+<p>Plataforma IoT que monitorea laboratorios farmacéuticos con ESP32 y Raspberry Pi. <em>En equipo.</em></p>
+<p><strong>Qué hice:</strong> el modelo de arquitectura en C4, autenticación y perfiles en Angular, y gestión de equipos y Edge Gateways en backend, web y móvil.</p>
+<p><a href="https://qualitrack-iotech.web.app/">Web</a> · <a href="https://github.com/IoTech-2620-8741/qualitrack-web-app">Código</a> · <a href="https://github.com/IoTech-2620-8741/qualitrack-report/tree/main/report/assets/img/main-content/chapter-iv/c4">Diagramas C4</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://rumbo-web-rho.vercel.app"><img src="assets/rumbo.jpg" alt="Panel de administración de Rumbo"></a>
+<h3>Rumbo</h3>
+<p>Navegación para clínicas con balizas BLE y realidad aumentada. <em>En equipo.</em></p>
+<p><strong>Qué hice:</strong> la base del backend en Spring Boot, identidad y sesiones, analíticas con caché en Redis y rutas accesibles.</p>
+<p><a href="https://rumbo-web-rho.vercel.app">Web</a> · <a href="https://github.com/arquitecturas-software-emergentes-9061/rumbo-api">Código</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/yakudev/orion"><img src="assets/orion.jpg" alt="Interfaz web de Orion con datos de ejemplo"></a>
+<h3>Orion</h3>
+<p>Agente de IA que registra gastos e ingresos a partir de lenguaje natural y resume la semana. Elige la herramienta que necesita y funciona con Claude o Gemini. <em>Individual.</em></p>
+<p>TypeScript · Express · PostgreSQL · Prisma · Vue 3</p>
+<p><a href="https://github.com/yakudev/orion">Código</a> · <a href="https://github.com/yakudev/orion-frontend">Frontend</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/yakumateo/hoops-league"><img src="assets/hoops-league.jpg" alt="Tabla de posiciones de hoops-league con datos de ejemplo"></a>
+<h3>hoops-league</h3>
+<p>API para una liga amateur de básquet, con arquitectura hexagonal y un dominio que no depende de Spring ni de JPA. <em>Individual.</em></p>
+<p>Java 21 · Spring Boot 4 · PostgreSQL · Flyway · Testcontainers</p>
+<p><a href="https://github.com/yakumateo/hoops-league">Código</a></p>
+</td>
+</tr>
+</table>
 
-**Bases de datos**
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
+**También:**
 
-**Redes & Seguridad**
-![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=flat&logo=cisco&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+- **Rutana**, SaaS de logística para transportistas, en equipo. Fui el principal desarrollador del [backend en C# .NET con DDD](https://github.com/QoriTech-7468/BackEnd-WebApplication) y, en [Vue](https://github.com/QoriTech-7468/FrontEnd-WebApplication), hice la planificación de rutas, el mapa y la vista del transportista.
+- **[Calculator](https://github.com/yakumateo/sezzle-calculator)**, prueba técnica individual con un microservicio en Go, un frontend en React, contrato OpenAPI y modelo C4.
 
-**DevOps & Herramientas**
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
+## Con qué trabajo
 
-## 🚀 Proyectos destacados
+| | |
+|---|---|
+| **Backend** | Java con Spring Boot, C# con .NET, TypeScript con Node.js, Python |
+| **Arquitectura** | Domain-Driven Design, hexagonal, C4 con Structurizr |
+| **Datos** | PostgreSQL, MySQL, SQL Server, Redis, Power BI |
+| **Frontend y móvil** | Angular, Vue, React, Flutter, Kotlin |
+| **Entrega** | Docker, GitHub Actions |
 
-| Proyecto | Descripción | Stack |
-|----------|-------------|-------|
-| [Rutana](https://github.com/QoriTech-7468/FrontEnd-WebApplication) | Plataforma SaaS de logística para transportistas en Perú | Vue.js · C# .NET · DDD · Docker |
-| [Restock](https://github.com/Restock-4292/UI-Topic-Frontend) | Plataforma de gestión de inventarios empresarial | Angular · Spring Boot · JWT · DDD |
-| [GYF Care](https://github.com/yakumateo/GYF-Care) | Asignación inteligente de pacientes a hospitales con grafos | Python · Streamlit · NetworkX |
+## Contacto
 
-## 📜 Certificaciones
-
-- 🖥️ Google IT Support Professional Certificate — Google / Coursera (2026)
-- 🔒 Google Cybersecurity Certificate — Google / Coursera (2025)
-- ⚡ Scrum Fundamentals Certified — SCRUMstudy (2024)
-- 🍃 Introduction to MongoDB — MongoDB University (2024)
-
-## 📫 Contacto
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yaku-mateo-guzman)
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:yakumateo.guzman@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/yaku-mateo-guzman) · [yakumateo.guzman@gmail.com](mailto:yakumateo.guzman@gmail.com)
